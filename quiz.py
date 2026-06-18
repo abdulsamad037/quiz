@@ -48,13 +48,13 @@ def run_quiz(questions):
             print("CORRECT!")
             score += 1
         else:
-            print(f"WRONG! The correct answer was : {correct_ans}")
+            print(f"Wrong Answer! The correct answer was : {correct_ans}")
 
     #The final score
     print(f"\nQuiz finished! Your score : {score}/{len(questions)}")
 
 if __name__ == "__main__" :
-    print("...LOADING...")
+    print("...Loading...")
     questions = fetch_questions()
     run_quiz(questions)
 
